@@ -1,0 +1,171 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ====== LAYOUT GERAL ====== */
+body {
+  background: #f3f4f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.todo-container {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #111827;
+  text-transform: capitalize;
+}
+
+/* ====== FORMULÁRIOS ====== */
+form {
+  margin-bottom: 1.5rem;
+}
+
+form p {
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.form-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-control input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.form-control input:focus {
+  border-color: #2563eb;
+}
+
+.form-control button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.form-control button:hover {
+  background: #1d4ed8;
+}
+
+/* ====== TOOLBAR ====== */
+#toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+#search input {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#search button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #666;
+}
+
+#filter select {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* ====== LISTA DE TAREFAS ====== */
+#todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.todo:hover {
+  background: #f3f4f6;
+}
+
+.todo h3 {
+  flex: 1;
+  font-size: 1rem;
+  color: #111827;
+  font-weight: 500;
+}
+
+/* ====== BOTÕES ====== */
+.todo button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #6b7280;
+  font-size: 1.1rem;
+  transition: color 0.2s ease;
+}
+
+.todo button:hover {
+  color: #2563eb;
+}
+
+/* ====== ESTADO: TAREFA CONCLUÍDA ====== */
+.todo.done {
+  background: #d1fae5;
+  border-color: #10b981;
+}
+
+.todo.done h3 {
+  text-decoration: line-through;
+  color: #065f46;
+  opacity: 0.8;
+}
+
+/* ====== FORM DE EDIÇÃO (ESCONDIDO) ====== */
+.hide {
+  display: none;
+}
